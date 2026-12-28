@@ -30,7 +30,7 @@ One zip per item version, `items/<kind>/<id>/<version>.zip` in a hub:
 | `pack` | `{"items": [{"kind", "id", "version", "ticked": true}]}` |
 
 `content_hash` is the sha256, in hex, of the content written as JSON with sorted keys, no spaces and only ASCII.
-`basis`: `original`, `fan work`, `licensed`. `rating`: `everyone`, `teen`, `mature`.
+`basis`: `original`, `fan work`, `licensed`. `licence` may be left out or empty. `rating`: `everyone`, `teen`, `mature`.
 
 Limits, checked from the headers before anything is read: 8 files, 16 MiB a file, 32 MiB an item, a compression
 ratio of 400 for files over 1 MiB, names only as above, no links. 200 items in a pack. `name` 80 characters,
