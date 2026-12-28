@@ -19,7 +19,7 @@ One zip per item version, `items/<kind>/<id>/<version>.zip` in a hub:
  "suggests": [{"kind": "setting", "id": "saltmarch-90be11d4", "name": "Saltmarch",
                "why": "How tide magic works is in the setting"}],
  "characters": [{"id": "ottoline-pike-77c0e2ab", "name": "Ottoline Pike", "in_cast": true}],
- "content": "sha256 of item.json"}
+ "content": "content_hash of item.json"}
 ```
 
 | Kind | `item.json` |
@@ -29,6 +29,7 @@ One zip per item version, `items/<kind>/<id>/<version>.zip` in a hub:
 | `style` | npc_maker's template document (`portrait_templates.check`). A `fallback` that isn't a shipped preset is dropped |
 | `pack` | `{"items": [{"kind", "id", "version", "ticked": true}]}` |
 
+`content_hash` is the sha256, in hex, of the content written as JSON with sorted keys, no spaces and only ASCII.
 `basis`: `original`, `fan work`, `licensed`. `rating`: `everyone`, `teen`, `mature`.
 
 Limits, checked from the headers before anything is read: 8 files, 16 MiB a file, 32 MiB an item, a compression
