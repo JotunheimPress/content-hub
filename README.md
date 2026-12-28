@@ -23,10 +23,10 @@ It is meant for [Whimsy](https://github.com/JotunheimPress/whimsy),
 
 ## What may be here
 
-- **Original work, or work licensed for sharing.** No fan works: nothing set in someone else's books, films or
-  games, and none of their characters.
+- **Original work, fan works, and work you may share.** A fan work is set in someone else's books, films or games, or
+  has their characters: say so in its `basis`, write it in your own words, and don't copy their text or pictures.
 - **No real people,** in the text or in a portrait's prompt.
-- Every item names its author, its licence and an age rating, and follows
+- Every item names its author, what it is based on and an age rating, and follows
   [GitHub's Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies).
 
 If something here is yours and shouldn't be, please open an issue.
@@ -38,5 +38,5 @@ If something here is yours and shouldn't be, please open an issue.
 
 ## Licence
 
-This repository's own text is under the MIT licence ([LICENSE](LICENSE)). **Each item has its own licence**, named
-in its manifest and in the index.
+This repository's own text is under the MIT licence ([LICENSE](LICENSE)). It doesn't cover the
+items, which stay their authors'. An author may name a licence for an item, and doesn't have to.
